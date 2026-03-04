@@ -1,0 +1,12 @@
+Review for issues across these categories:
+1. Security (injection, SSRF, path traversal, secret leakage, missing auth)
+2. Resilience (missing timeouts, unbounded allocations, no cleanup/shutdown)
+3. Correctness (bugs, race conditions, wrong types, dead code)
+4. Consistency (mixed patterns, naming, logging styles, error formats)
+
+For each issue return: severity, file:line, description, fix.
+Exclude: [list anything already addressed]
+
+Prompt the user for the scope of the code review, specific feature or whole codebase.
+
+After a successful run and fix session. Prompt for a final review pass.
