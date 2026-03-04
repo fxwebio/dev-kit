@@ -33,12 +33,14 @@ Each issue is reported with severity, file:line, description, and fix.
 
 **Output:** A clean codebase with all issues addressed.
 
-## 4. Test (`/run-code-qa`, `/run-code-tests`)
+## 4. Test (`/code-qa`, `/code-test`)
 
 Run code quality checks and the test suite against the finished work.
 
-- `/run-code-qa` — linting, static analysis, code style fixes
-- `/run-code-tests` — full test suite
+- `/code-qa [project]` — linting, static analysis, code style fixes
+- `/code-test [project]` — full test suite
+
+Both accept an optional project name. If omitted, the project is inferred from conversation context.
 
 **When to use:** After review, before committing. Both should pass cleanly.
 
@@ -47,7 +49,7 @@ Run code quality checks and the test suite against the finished work.
 ## Summary
 
 ```
-/plan  →  /critique  →  build  →  /review  →  /run-code-qa  →  /run-code-tests  →  commit
+/plan  →  /critique  →  build  →  /review  →  /code-qa  →  /code-test  →  commit
 ```
 
 Each stage catches different classes of problems. Planning prevents wasted effort. Critique prevents bad design. Review prevents bugs. Tests prevent regressions.
