@@ -1,5 +1,5 @@
 ---
-name: run-code-tests
+name: code-test
 description: Run tests for a project
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: run-code-qa
+name: code-qa
 description: Run code quality checks for a project
 ---
 
