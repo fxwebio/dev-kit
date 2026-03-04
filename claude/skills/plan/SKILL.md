@@ -1,5 +1,5 @@
 ---
-name: planner
+name: plan (solution design)
 description: Run the planning prompt for a new feature or task
 ---
 
