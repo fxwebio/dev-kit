@@ -1,5 +1,5 @@
 ---
-name: plan
+name: planner
 description: Run the planning prompt for a new feature or task
 ---
 
