@@ -15,8 +15,8 @@ dev-kit/
         ├── plan/
         ├── review/
         ├── critique/
-        ├── run-code-qa/
-        └── run-code-tests/
+        ├── code-qa/
+        └── code-test/
 ```
 
 ## Setup
@@ -31,15 +31,15 @@ cp -r claude/skills/* ~/.claude/skills/
 
 Once copied, skills are available in any Claude Code session:
 
-- `/plan` — Run the planning prompt for a new feature or task
+- `/plan` — Plan a solution design for a new feature or task
 - `/review` — Code review for security, resilience, correctness and consistency
 - `/critique` — Critique a design for assumptions, scale issues and engineering concerns
-- `/run-code-qa` — Run code quality checks (reads project COMMANDS.md)
-- `/run-code-tests` — Run tests (reads project COMMANDS.md)
+- `/code-qa [project]` — Run code quality checks (reads project COMMANDS.md)
+- `/code-test [project]` — Run tests (reads project COMMANDS.md)
 
 ### Project COMMANDS.md
 
-The `run-code-qa` and `run-code-tests` skills look for a `COMMANDS.md` file in the project root to find the commands to run. Example:
+The `code-qa` and `code-test` skills look for a `COMMANDS.md` file in the project root to find the commands to run. Both accept an optional project name argument — if omitted, they infer the project from conversation context. Example:
 
 ```markdown
 # Commands
