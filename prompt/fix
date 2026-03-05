@@ -1,0 +1,20 @@
+Diagnose and fix a bug.
+
+Context: $ARGUMENTS
+
+If no context was provided, ask the user for: what is the expected behaviour, what actually happens, and any steps to reproduce or relevant logs.
+
+Principles
+- Understand before you act. Never patch blindly.
+- Trace the root cause, not just the symptom.
+- The fix should meet the same standards as new code — match project code style and conventions.
+- Prefer the smallest change that fully resolves the issue. Avoid unrelated refactors.
+- If the fix touches a pattern used elsewhere, check for the same bug in those places.
+
+Process
+1. Gather context — review any information provided. Identify what's missing and ask.
+2. Locate — use Grep and Read to find the affected code path. Read surrounding code to understand intent, conventions, and related logic.
+3. Root cause — explain the cause before proposing a fix.
+4. Propose — describe the fix. Call out trade-offs or edge cases. If there are multiple approaches, recommend one.
+5. Implement — apply the fix. Match existing patterns.
+6. Verify — run tests if they exist. Otherwise suggest how to confirm the fix.

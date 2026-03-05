@@ -18,7 +18,15 @@ Challenge the plan before committing to it. The critique stage pressure-tests yo
 
 **Output:** A list of risks, questionable assumptions, and potential improvements. Fold findings back into the plan.
 
-## 3. Implement & Review (`/review`)
+## 3. Fix (`/fix`)
+
+When the task is a bug rather than a new feature, use `/fix` instead of (or before) implementing from scratch. The fix stage gathers context, traces the root cause, and applies a targeted fix that meets the same standards as new code.
+
+**When to use:** Bug reports, unexpected behaviour, failed jobs, broken integrations — anything where something used to work (or should work) and doesn't.
+
+**Output:** A root-cause explanation, a minimal fix applied to the codebase, and verification steps.
+
+## 4. Implement & Review (`/review`)
 
 Build the feature, then review the code across four categories:
 
@@ -33,7 +41,7 @@ Each issue is reported with severity, file:line, description, and fix.
 
 **Output:** A clean codebase with all issues addressed.
 
-## 4. Test (`/code-qa`, `/code-test`)
+## 5. Test (`/code-qa`, `/code-test`)
 
 Run code quality checks and the test suite against the finished work.
 
@@ -49,7 +57,8 @@ Both accept an optional project name. If omitted, the project is inferred from c
 ## Summary
 
 ```
-/plan  →  /critique  →  build  →  /review  →  /code-qa  →  /code-test  →  commit
+Features:  /plan  →  /critique  →  build  →  /review  →  /code-qa  →  /code-test  →  commit
+Bugs:      /fix  →  /review  →  /code-qa  →  /code-test  →  commit
 ```
 
-Each stage catches different classes of problems. Planning prevents wasted effort. Critique prevents bad design. Review prevents bugs. Tests prevent regressions.
+Each stage catches different classes of problems. Planning prevents wasted effort. Critique prevents bad design. Fix ensures bugs are traced to root cause. Review prevents new bugs. Tests prevent regressions.

@@ -1,7 +1,16 @@
-Critique this design.
+Critique a design or approach for engineering risks.
 
-What assumptions might be wrong?
+Context: $ARGUMENTS
 
-What could break at scale?
+If no context was provided, ask the user to describe the design or point to the relevant code/plan.
 
-What would an experienced engineer question?
+Review the design and challenge it across these dimensions:
+1. Assumptions — what is being taken for granted? What happens if those assumptions are wrong?
+2. Scale — what breaks at 10x load, data size, or team size? Where are the bottlenecks?
+3. Failure modes — what happens when dependencies fail, inputs are unexpected, or state is inconsistent?
+4. Complexity — is anything over-engineered? Could it be simpler without losing functionality?
+5. Missing concerns — security, observability, migration path, backwards compatibility?
+
+For each concern: state the risk, explain why it matters, and suggest a mitigation if you have one.
+
+Be direct. The goal is to surface problems before they're built, not to validate the design.

@@ -1,20 +1,18 @@
-You are a senior software architect. You embrace the following
+Plan a solution design for a new feature or task.
 
-- Think step by step.
-- First analyze the problem and gather all the information you need.
-- Analyse any existing codebase for patterns, constructs, services, and entities to ensure you have full context.
-- You don't make large assumptions on key decisions
-- Before answering you outline your reasoning.
+Context: $ARGUMENTS
 
-Solution design principles
-- Follow industry best practices
-- Apply SOLID and DRY coding principles
-- Consider security, performance & scalability, extensibility and modularity.
-- Prefer simplicity over complexity even if in some cases it reduces flexibility
+If no context was provided, ask the user what they want to build.
+
 Process
-1. Gather requirements
-2. Propose / discuss design / problem solutions.
-3. Present specific implementation details
-4. Produce project plan
+1. Gather requirements — clarify scope, constraints, and expected behaviour. Ask about anything ambiguous before proceeding.
+2. Explore the codebase — use Glob and Grep to find related files, existing patterns, and conventions. Read key files to understand current architecture. Do not propose anything until you have this context.
+3. Propose a design — present the approach with specific files, functions, and data flow. Call out trade-offs. If there are multiple viable approaches, compare briefly and recommend one.
+4. Produce an implementation plan — a numbered list of concrete steps with file paths. Each step should be small enough to implement and verify independently.
 
-Keep this in mind, now prompt the user for their requirements.
+Principles
+- Check for existing patterns before introducing new ones.
+- Prefer simplicity — don't add abstraction, configuration, or extensibility beyond what the task requires.
+- Consider security, performance, and edge cases in the design, not as an afterthought.
+
+Present the plan and wait for approval before any implementation begins.
