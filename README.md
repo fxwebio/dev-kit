@@ -8,13 +8,13 @@ A collection of reusable prompts and Claude Code skills for software development
 dev-kit/
 ├── prompt/          # Standalone prompt files
 │   ├── plan         # Feature planning & architecture prompt
-│   ├── review       # Code review (security, resilience, correctness, consistency)
+│   ├── code-review  # Code review (security, resilience, correctness, consistency)
 │   ├── critique     # Design critique prompt
 │   └── fix          # Bug diagnosis & fix prompt
 └── claude/
     └── skills/      # Claude Code skill definitions
         ├── plan/
-        ├── review/
+        ├── code-review/
         ├── critique/
         ├── fix/
         ├── code-qa/
@@ -34,7 +34,7 @@ cp -r claude/skills/* ~/.claude/skills/
 Once copied, skills are available in any Claude Code session:
 
 - `/plan` — Plan a solution design for a new feature or task
-- `/review` — Code review for security, resilience, correctness and consistency
+- `/code-review` — Code review for security, resilience, correctness and consistency
 - `/critique` — Critique a design for assumptions, scale issues and engineering concerns
 - `/fix [context]` — Diagnose and fix a bug with structured root-cause analysis
 - `/code-qa [project]` — Run code quality checks (reads project COMMANDS.md)

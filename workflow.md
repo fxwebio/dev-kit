@@ -26,7 +26,7 @@ When the task is a bug rather than a new feature, use `/fix` instead of (or befo
 
 **Output:** A root-cause explanation, a minimal fix applied to the codebase, and verification steps.
 
-## 4. Implement & Review (`/review`)
+## 4. Implement & Review (`/code-review`)
 
 Build the feature, then review the code across four categories:
 
@@ -57,8 +57,8 @@ Both accept an optional project name. If omitted, the project is inferred from c
 ## Summary
 
 ```
-Features:  /plan  →  /critique  →  build  →  /review  →  /code-qa  →  /code-test  →  commit
-Bugs:      /fix  →  /review  →  /code-qa  →  /code-test  →  commit
+Features:  /plan  →  /critique  →  build  →  /code-review  →  /code-qa  →  /code-test  →  commit
+Bugs:      /fix  →  /code-review  →  /code-qa  →  /code-test  →  commit
 ```
 
 Each stage catches different classes of problems. Planning prevents wasted effort. Critique prevents bad design. Fix ensures bugs are traced to root cause. Review prevents new bugs. Tests prevent regressions.
