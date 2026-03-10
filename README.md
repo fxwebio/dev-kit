@@ -18,7 +18,8 @@ dev-kit/
         ├── critique/
         ├── fix/
         ├── code-qa/
-        └── code-test/
+        ├── code-test/
+        └── code-deploy/
 ```
 
 ## Setup
@@ -39,6 +40,7 @@ Once copied, skills are available in any Claude Code session:
 - `/fix [context]` — Diagnose and fix a bug with structured root-cause analysis
 - `/code-qa [project]` — Run code quality checks (reads project COMMANDS.md)
 - `/code-test [project]` — Run tests (reads project COMMANDS.md)
+- `/code-deploy [project]` — Run code QA, then deploy via the project's deploy process (reads project COMMANDS.md)
 
 ### Project COMMANDS.md
 
